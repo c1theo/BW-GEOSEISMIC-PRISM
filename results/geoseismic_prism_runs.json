@@ -1,0 +1,456 @@
+{
+  "per_discipline": {
+    "Biot_Consolidation_Settlement": {
+      "BW_GEOSEISMIC_PRISM": {
+        "nrmse": 0.028479582041859977,
+        "mape_pct": 1.2328065963767283,
+        "p95_pct": 3.4778211338766423,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 2.9656178220038285,
+        "safe_gap_pct": 3.208217380075168,
+        "mean_viol_pct": 0.0
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.028479582041859977,
+        "mape_pct": 1.2328065963767283,
+        "p95_pct": 3.4778211338766423,
+        "safe_cov_pct": 46.666666666666664,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 1.2328065963767283,
+        "mean_viol_pct": 0.49791617687737166
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.12372602616045617,
+        "mape_pct": 6.523296685857452,
+        "p95_pct": 17.652863310827772,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 15.07657527866698,
+        "safe_gap_pct": 17.88145639332775,
+        "mean_viol_pct": 0.025412003202254986
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.12019264253930823,
+        "mape_pct": 6.734964969995276,
+        "p95_pct": 17.285782037525898,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 12.106344493861718,
+        "safe_gap_pct": 15.653276321636096,
+        "mean_viol_pct": 0.09631754147390749
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.28259561390635624,
+        "mape_pct": 15.747187647466404,
+        "p95_pct": 62.427537578532245,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 32.08238495809063,
+        "safe_gap_pct": 39.70502318975318,
+        "mean_viol_pct": 0.04003900275805529
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.31589551225240514,
+        "mape_pct": 15.769370824899184,
+        "p95_pct": 49.446793997136695,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 36.47456659424009,
+        "safe_gap_pct": 42.97541979617134,
+        "mean_viol_pct": 0.3483639432278229
+      },
+      "MLP_Direct": {
+        "nrmse": 1.7801772416773631,
+        "mape_pct": 87.53519048295017,
+        "p95_pct": 280.4025966162838,
+        "safe_cov_pct": 88.33333333333333,
+        "over_design_pct": 198.76512968408088,
+        "safe_gap_pct": 345.1425572283463,
+        "mean_viol_pct": 3.4150245408653976
+      },
+      "Coarse_Geo_Only": {
+        "nrmse": 1.4961332845356454,
+        "mape_pct": 61.852255983278205,
+        "p95_pct": 131.0997129780678,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 51.814171594270185,
+        "safe_gap_pct": 143.98424590972,
+        "mean_viol_pct": 0.0
+      }
+    },
+    "BoucWen_Seismic_Drift": {
+      "BW_GEOSEISMIC_PRISM": {
+        "nrmse": 0.14602376604752781,
+        "mape_pct": 5.134920788215528,
+        "p95_pct": 15.429794466331376,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 17.85857481492694,
+        "safe_gap_pct": 20.726931516634636,
+        "mean_viol_pct": 0.27493577400994523
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.14602376604752781,
+        "mape_pct": 5.134920788215528,
+        "p95_pct": 15.429794466331376,
+        "safe_cov_pct": 68.33333333333333,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 5.134920788215528,
+        "mean_viol_pct": 1.5502324486888879
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.19988769569688597,
+        "mape_pct": 10.346449684782266,
+        "p95_pct": 24.532520979870576,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 23.875430008473806,
+        "safe_gap_pct": 27.829183894099636,
+        "mean_viol_pct": 0.13950043427352904
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.18339294990174768,
+        "mape_pct": 9.1364152084415,
+        "p95_pct": 29.284032320962428,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 23.551262613553593,
+        "safe_gap_pct": 27.93679992061737,
+        "mean_viol_pct": 0.0
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.4680876993311297,
+        "mape_pct": 19.153263336337886,
+        "p95_pct": 46.95667133721281,
+        "safe_cov_pct": 90.0,
+        "over_design_pct": 39.82947728833319,
+        "safe_gap_pct": 48.35003434175194,
+        "mean_viol_pct": 1.8360112526465453
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.4645964892003109,
+        "mape_pct": 22.321603504909984,
+        "p95_pct": 51.254550536542844,
+        "safe_cov_pct": 90.0,
+        "over_design_pct": 48.750455423177186,
+        "safe_gap_pct": 60.33644106024841,
+        "mean_viol_pct": 1.6178158035957388
+      },
+      "MLP_Direct": {
+        "nrmse": 0.9183746560561171,
+        "mape_pct": 50.94755532677807,
+        "p95_pct": 116.91606833499186,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 173.25792313862453,
+        "safe_gap_pct": 225.60641023319928,
+        "mean_viol_pct": 0.34517337080184624
+      },
+      "Coarse_Geo_Only": {
+        "nrmse": 1.1211434653581986,
+        "mape_pct": 67.87429476742378,
+        "p95_pct": 94.29584711742226,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 1563.810549344439,
+        "safe_gap_pct": 457.9535434789749,
+        "mean_viol_pct": 1.078948535234114
+      }
+    },
+    "Bishop_Slope_FoS": {
+      "BW_GEOSEISMIC_PRISM": {
+        "nrmse": 0.03483185352821038,
+        "mape_pct": 1.163174972578828,
+        "p95_pct": 4.081873439012085,
+        "safe_cov_pct": 86.66666666666667,
+        "over_design_pct": 1.690700513802538,
+        "safe_gap_pct": 1.9029080534034137,
+        "mean_viol_pct": 0.17342554160724588
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.03483185352821038,
+        "mape_pct": 1.163174972578828,
+        "p95_pct": 4.081873439012085,
+        "safe_cov_pct": 38.333333333333336,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 1.163174972578828,
+        "mean_viol_pct": 0.647430489616827
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.05987657738882158,
+        "mape_pct": 1.8363388425742242,
+        "p95_pct": 4.9017030866054485,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 3.98559020896106,
+        "safe_gap_pct": 3.489436731632456,
+        "mean_viol_pct": 0.04985230771270061
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.059111623487168294,
+        "mape_pct": 1.8009014281813045,
+        "p95_pct": 4.882735591762922,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 4.228917764517747,
+        "safe_gap_pct": 3.6426434320512047,
+        "mean_viol_pct": 0.010224676490198965
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.48556743036983246,
+        "mape_pct": 13.735943184348216,
+        "p95_pct": 30.947537456081825,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 22.933902189297832,
+        "safe_gap_pct": 22.025997932337365,
+        "mean_viol_pct": 0.40332066636626684
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.4607806898997286,
+        "mape_pct": 13.604593243576549,
+        "p95_pct": 42.752954395320764,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 21.263435092421112,
+        "safe_gap_pct": 21.553956110180085,
+        "mean_viol_pct": 1.0723732008247915
+      },
+      "MLP_Direct": {
+        "nrmse": 0.27495582986253814,
+        "mape_pct": 10.42833855335375,
+        "p95_pct": 21.283238257466984,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 16.934282106945435,
+        "safe_gap_pct": 15.752249490691172,
+        "mean_viol_pct": 0.34172082314640523
+      },
+      "Coarse_Geo_Only": {
+        "nrmse": 0.654845073424207,
+        "mape_pct": 21.134536009712722,
+        "p95_pct": 46.92618155563063,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 34.9010608511392,
+        "safe_gap_pct": 36.38064521670212,
+        "mean_viol_pct": 0.47282255963439584
+      }
+    },
+    "Pile_Nonlinear_PY_Moment": {
+      "BW_GEOSEISMIC_PRISM": {
+        "nrmse": 0.056434080766141835,
+        "mape_pct": 0.9599048605865359,
+        "p95_pct": 2.1390139106260997,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 1.5606208426923582,
+        "safe_gap_pct": 1.931312537060633,
+        "mean_viol_pct": 0.32848760722814313
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.056434080766141835,
+        "mape_pct": 0.9599048605865359,
+        "p95_pct": 2.1390139106260997,
+        "safe_cov_pct": 51.66666666666667,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 0.9599048605865359,
+        "mean_viol_pct": 0.6183119974124072
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.05619839092162926,
+        "mape_pct": 2.075616075645598,
+        "p95_pct": 6.796380445891693,
+        "safe_cov_pct": 88.33333333333333,
+        "over_design_pct": 2.9909735211092667,
+        "safe_gap_pct": 3.5632331405880944,
+        "mean_viol_pct": 0.3186033260577717
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.053854419588017274,
+        "mape_pct": 2.070700422667225,
+        "p95_pct": 6.596593939960066,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 4.330335247096672,
+        "safe_gap_pct": 4.679932913899018,
+        "mean_viol_pct": 0.18652083244029463
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.2668762987477923,
+        "mape_pct": 8.731930755342617,
+        "p95_pct": 27.0571358988777,
+        "safe_cov_pct": 98.33333333333333,
+        "over_design_pct": 24.242970207578416,
+        "safe_gap_pct": 25.48073977929252,
+        "mean_viol_pct": 0.1885819777961849
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.28168667069302394,
+        "mape_pct": 10.239819089875981,
+        "p95_pct": 26.354142621407277,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 28.94118353355413,
+        "safe_gap_pct": 30.957732440312707,
+        "mean_viol_pct": 0.0
+      },
+      "MLP_Direct": {
+        "nrmse": 2.4035963695471714,
+        "mape_pct": 80.19612523920009,
+        "p95_pct": 218.0039318439414,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 210.39243524052793,
+        "safe_gap_pct": 327.10814823181886,
+        "mean_viol_pct": 0.8184182246032737
+      },
+      "Coarse_Geo_Only": {
+        "nrmse": 0.6946034390094342,
+        "mape_pct": 19.16662049434679,
+        "p95_pct": 36.653988831760984,
+        "safe_cov_pct": 90.0,
+        "over_design_pct": 47.42296135635862,
+        "safe_gap_pct": 23.920635085818972,
+        "mean_viol_pct": 1.0774275985109163
+      }
+    },
+    "SiteAmp_Layered_SHWave": {
+      "BW_GEOSEISMIC_PRISM": {
+        "nrmse": 0.0032130029707188672,
+        "mape_pct": 0.053155786994582774,
+        "p95_pct": 0.07354079615911875,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 0.0371926654011215,
+        "safe_gap_pct": 0.06706951156928559,
+        "mean_viol_pct": 0.03184753240671035
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.0032130029707188672,
+        "mape_pct": 0.053155786994582774,
+        "p95_pct": 0.07354079615911875,
+        "safe_cov_pct": 38.333333333333336,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 0.053155786994582774,
+        "mean_viol_pct": 0.04347679369116116
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.016252596566616834,
+        "mape_pct": 0.2880738739281246,
+        "p95_pct": 0.9124354941874644,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 0.7911117856829414,
+        "safe_gap_pct": 0.7544925528983736,
+        "mean_viol_pct": 0.002261661013367431
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.01622217673183497,
+        "mape_pct": 0.2892127047644144,
+        "p95_pct": 0.9218796124609457,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 0.5931138353454009,
+        "safe_gap_pct": 0.586329305879978,
+        "mean_viol_pct": 0.0157703029321916
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.31424917503581945,
+        "mape_pct": 6.186382611074915,
+        "p95_pct": 16.543816700509787,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 13.983636606307412,
+        "safe_gap_pct": 16.09819571638415,
+        "mean_viol_pct": 0.4672519381499914
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.36635105679417,
+        "mape_pct": 8.318517394260212,
+        "p95_pct": 19.840260625869604,
+        "safe_cov_pct": 90.0,
+        "over_design_pct": 14.103428534833284,
+        "safe_gap_pct": 17.362563947874996,
+        "mean_viol_pct": 0.47695218967398634
+      },
+      "MLP_Direct": {
+        "nrmse": 0.46997150326985243,
+        "mape_pct": 13.21199369342912,
+        "p95_pct": 31.241475800619988,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 24.796121242010074,
+        "safe_gap_pct": 26.552225448324762,
+        "mean_viol_pct": 0.4971084484716985
+      },
+      "Coarse_Geo_Only": {
+        "nrmse": 0.2056761611877565,
+        "mape_pct": 6.685867444587096,
+        "p95_pct": 10.78118119157617,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 12.364896993066536,
+        "safe_gap_pct": 4.921951625224132,
+        "mean_viol_pct": 0.03481134968042847
+      }
+    },
+    "Dam_Forchheimer_PipingFoS": {
+      "BW_GEOSEISMIC_PRISM": {
+        "nrmse": 0.08570650209227486,
+        "mape_pct": 3.107754234158211,
+        "p95_pct": 7.519240384673885,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 6.186446518172552,
+        "safe_gap_pct": 6.638491908000111,
+        "mean_viol_pct": 0.14742927924491045
+      },
+      "Abl_NoConformalSafety": {
+        "nrmse": 0.08570650209227486,
+        "mape_pct": 3.107754234158211,
+        "p95_pct": 7.519240384673885,
+        "safe_cov_pct": 56.666666666666664,
+        "over_design_pct": 0.0,
+        "safe_gap_pct": 3.107754234158211,
+        "mean_viol_pct": 1.4701620368316426
+      },
+      "Abl_NoPhysicsAnchor": {
+        "nrmse": 0.18934631529889961,
+        "mape_pct": 4.887129142537593,
+        "p95_pct": 15.950898351989576,
+        "safe_cov_pct": 93.33333333333333,
+        "over_design_pct": 8.115568503731021,
+        "safe_gap_pct": 8.361683602943213,
+        "mean_viol_pct": 0.23207154711800404
+      },
+      "GPR_Mat52": {
+        "nrmse": 0.18878135963708462,
+        "mape_pct": 4.892970025521996,
+        "p95_pct": 15.964879693942185,
+        "safe_cov_pct": 91.66666666666666,
+        "over_design_pct": 8.320050550852905,
+        "safe_gap_pct": 8.656012291110478,
+        "mean_viol_pct": 0.290063273000881
+      },
+      "CatBoost_Direct": {
+        "nrmse": 0.48905093348069184,
+        "mape_pct": 11.498799953673823,
+        "p95_pct": 37.18635217404353,
+        "safe_cov_pct": 96.66666666666667,
+        "over_design_pct": 21.270707016174903,
+        "safe_gap_pct": 20.9934541114318,
+        "mean_viol_pct": 0.19968699821655245
+      },
+      "LightGBM_Direct": {
+        "nrmse": 0.4318902033959814,
+        "mape_pct": 19.419721300416146,
+        "p95_pct": 51.413010995762356,
+        "safe_cov_pct": 88.33333333333333,
+        "over_design_pct": 25.714666349394133,
+        "safe_gap_pct": 23.975092185949404,
+        "mean_viol_pct": 1.867364616880333
+      },
+      "MLP_Direct": {
+        "nrmse": 0.31691598071664595,
+        "mape_pct": 18.13048375723371,
+        "p95_pct": 42.84428192178925,
+        "safe_cov_pct": 95.0,
+        "over_design_pct": 30.569981283019782,
+        "safe_gap_pct": 32.21641910752294,
+        "mean_viol_pct": 1.0514428595852654
+      },
+      "Coarse_Geo_Only": {
+        "nrmse": 1.2930730165010076,
+        "mape_pct": 75.54692239648139,
+        "p95_pct": 91.8670503385078,
+        "safe_cov_pct": 100.0,
+        "over_design_pct": 44.07975158907907,
+        "safe_gap_pct": 86.32577825999712,
+        "mean_viol_pct": 0.0
+      }
+    }
+  },
+  "corruption_drifts": {
+    "Biot_Consolidation_Settlement": 0.0,
+    "BoucWen_Seismic_Drift": 0.0,
+    "Bishop_Slope_FoS": 0.0,
+    "Pile_Nonlinear_PY_Moment": 0.0,
+    "SiteAmp_Layered_SHWave": 0.0,
+    "Dam_Forchheimer_PipingFoS": 0.0
+  }
+}
